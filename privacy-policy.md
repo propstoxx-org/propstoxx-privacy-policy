@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Effective 20 December 2026*
+*Effective 30 December 2026*
 
 This policy explains how PROPSTOXX ADVISORS LLP ("PropStoxx", "we") handles personal data in the PropStoxx builder dashboard, including data we receive when a real estate builder connects Google Ads or Meta (Facebook and Instagram) lead ads.
 
@@ -45,20 +45,22 @@ We use this information only to show a builder the leads from their own Facebook
 - The builder's Facebook access and the access to each Page they chose, encrypted, so leads can be read without signing in each time.
 - The IDs and names of the Facebook Pages the builder chose, and when each one last sent a lead.
 
-When a new lead arrives through instant leads, we also save a notification for the builder's admins in the dashboard. It shows the person's name, phone number and email address, the ad account and the time. We delete these notifications after 60 days for Google Ads leads and 90 days for Facebook and Instagram leads, or as soon as the builder disconnects that source. Apart from these notifications, we do not store leads, and we keep lead details out of our logs.
+When a new lead arrives through instant leads, we also save a notification in the dashboard for the builder's users who can see every lead, and for the team member the lead is assigned to. It shows the person's name, phone number and email address, the ad account and the time. We delete these notifications after 60 days for Google Ads leads and 90 days for Facebook and Instagram leads, or as soon as the builder disconnects that source.
+
+For each lead the dashboard still shows, we also keep the lead's ID, the team member it is assigned to, its follow-up status, the follow-up count, and the team's notes. A note can include what the customer said. We delete the assignment and the notes when the source stops showing the lead, or as soon as the builder disconnects that source. Apart from these notifications, assignments and notes, we do not store the lead itself, and we keep lead details out of our logs.
 
 Builders can also save the email addresses and phone numbers of their own staff who should receive lead alerts.
 
 ## Who can see the information
 
-- The builder whose ads produced the lead.
+- The builder whose ads produced the lead. The builder's admins can see every lead. A sales team member can see the leads assigned to them, and the notes on those leads.
 - Service providers that host and run our systems, such as Google Cloud, only to provide the service.
 - Our authorised staff, only when needed for support you ask for, security or legal reasons.
 - Authorities, when the law requires it.
 
 ## If you filled in a builder's ad form
 
-The builder decides why and how your details are used, and may contact you about your enquiry. Google or Meta holds your details for the builder; we keep only the dashboard notification described above, for up to 60 days (Google) or 90 days (Facebook and Instagram). To correct or delete them, ask the builder, or write to us and we will help.
+The builder decides why and how your details are used, and may contact you about your enquiry. Google or Meta holds your details for the builder. We keep the dashboard notification, the assignment, and the team's notes described above, for up to 60 days (Google) or 90 days (Facebook and Instagram). To correct or delete them, ask the builder, or write to us and we will help.
 
 ## How to remove our Google or Facebook access
 
